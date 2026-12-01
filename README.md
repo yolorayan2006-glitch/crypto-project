@@ -8,7 +8,8 @@ API -> fetch_crypto.py -> transform_crypto.py -> load_crypto.py -> crypto_dashbo
 ## Files
 - fetch_crypto.py: Extracts market data from API
 - transform_crypto.py: Cleans and transforms data
-- load_crypto.py: Loads data into database
+- load_crypto.py:  Loads transformed data into PostgreSQL
+
 - crypto_dashboard.pbix: Power BI dashboard
 - requirements.txt: Python dependencies
 - .env.example: Environment template
